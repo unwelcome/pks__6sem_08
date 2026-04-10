@@ -1,0 +1,10 @@
+C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem1_var14\obj\Debug\PR8_Zharov_RPA_Desktop_p2_Problem1_var14.csproj.AssemblyReference.cache
+C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem1_var14\obj\Debug\PR8_Zharov_RPA_Desktop_p2_Problem1_var14.PR8_Zharov_RPA_Desktop_p2_Problem1_var14.resources
+C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem1_var14\obj\Debug\PR8_Zharov_RPA_Desktop_p2_Problem1_var14.Properties.Resources.resources
+C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem1_var14\obj\Debug\PR8_Zharov_RPA_Desktop_p2_Problem1_var14.csproj.GenerateResource.cache
+C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem1_var14\obj\Debug\PR8_Zharov_RPA_Desktop_p2_Problem1_var14.csproj.CoreCompileInputs.cache
+C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem1_var14\bin\Debug\PR8_Zharov_RPA_Desktop_p2_Problem1_var14.exe.config
+C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem1_var14\bin\Debug\PR8_Zharov_RPA_Desktop_p2_Problem1_var14.exe
+C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem1_var14\bin\Debug\PR8_Zharov_RPA_Desktop_p2_Problem1_var14.pdb
+C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem1_var14\obj\Debug\PR8_Zharov_RPA_Desktop_p2_Problem1_var14.exe
+C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem1_var14\obj\Debug\PR8_Zharov_RPA_Desktop_p2_Problem1_var14.pdb

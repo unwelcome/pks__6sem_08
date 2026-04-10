@@ -1,0 +1,126 @@
+2026-04-10T13:07:26+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T13:07:32+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\fe40a30a-4ca8-4fa3-9f98-9730ce494593\nexus_107.py
+2026-04-10T13:07:47+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T13:08:37+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T13:08:39+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\23aa0fa3-30dd-4319-a546-1534e3faa5d1\nexus_107.py
+2026-04-10T13:08:59+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T13:10:31+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T13:10:32+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\5af42bd4-ba7d-4408-903a-3b5d41b11433\nexus_107.py
+2026-04-10T13:10:37+0300 ERROR: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\5af42bd4-ba7d-4408-903a-3b5d41b11433\nexus_107.py Ошибка: name 'delay' is not defined
+2026-04-10T13:10:37+0300 Окно выполнения: Процесс 1: ERROR:  ["name 'delay' is not defined"]
+2026-04-10T13:10:43+0300 ERROR: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T13:12:22+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T13:12:24+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\a0e4ea72-05b2-466f-98df-62b353954321\nexus_107.py
+2026-04-10T13:13:16+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\a0e4ea72-05b2-466f-98df-62b353954321\nexus_107.py
+2026-04-10T13:13:16+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T13:50:11+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T13:50:14+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\57602a56-3338-48f5-93f3-5a560c844117\nexus_107.py
+2026-04-10T13:50:29+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T14:21:24+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T14:21:27+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\61cf8f3a-d4a7-48df-b6a8-0ffdfd90e386\nexus_107.py
+2026-04-10T14:23:00+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\61cf8f3a-d4a7-48df-b6a8-0ffdfd90e386\nexus_107.py
+2026-04-10T14:23:02+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T14:23:42+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T14:23:45+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\27dc2452-1cad-4d98-b730-3e7486795ff3\nexus_107.py
+2026-04-10T14:24:16+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\27dc2452-1cad-4d98-b730-3e7486795ff3\nexus_107.py
+2026-04-10T14:24:19+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T14:25:45+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T14:25:48+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\879cba50-7725-4140-9dc8-c3eecaf740e0\nexus_107.py
+2026-04-10T14:25:57+0300 ERROR: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\879cba50-7725-4140-9dc8-c3eecaf740e0\nexus_107.py Ошибка: name 'my_array' is not defined
+2026-04-10T14:25:57+0300 Окно выполнения: Процесс 1: ERROR:  ["name 'my_array' is not defined"]
+2026-04-10T14:26:01+0300 ERROR: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T14:26:08+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T14:26:11+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\3da5c3ed-5df9-42c4-96df-f2f809d7d070\nexus_107.py
+2026-04-10T14:27:18+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\3da5c3ed-5df9-42c4-96df-f2f809d7d070\nexus_107.py
+2026-04-10T14:27:20+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T14:37:59+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T14:38:02+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\f31431a8-a481-4f92-ba6b-37c3c73850ba\nexus_107.py
+2026-04-10T14:38:10+0300 ERROR: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\f31431a8-a481-4f92-ba6b-37c3c73850ba\nexus_107.py Ошибка: 3
+2026-04-10T14:38:10+0300 Окно выполнения: Процесс 1: ERROR:  ["3"]
+2026-04-10T14:38:16+0300 ERROR: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T14:38:35+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T14:38:38+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\6ffd7dda-d2b0-4ee7-a39d-e3c3182047ea\nexus_107.py
+2026-04-10T14:38:46+0300 ERROR: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\6ffd7dda-d2b0-4ee7-a39d-e3c3182047ea\nexus_107.py Ошибка: 3
+2026-04-10T14:38:46+0300 Окно выполнения: Процесс 1: ERROR:  ["3"]
+2026-04-10T14:38:52+0300 ERROR: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T14:39:28+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T14:39:31+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\170e6e24-0c06-4d8a-a3c2-b0d45ad01527\nexus_107.py
+2026-04-10T14:39:48+0300 ERROR: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\170e6e24-0c06-4d8a-a3c2-b0d45ad01527\nexus_107.py Ошибка: 3
+2026-04-10T14:39:48+0300 Окно выполнения: Процесс 1: ERROR:  ["3"]
+2026-04-10T14:39:50+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T14:40:49+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T14:40:51+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\ab8fc2fd-0127-4d08-8e2c-e8e4a9100653\nexus_107.py
+2026-04-10T14:41:21+0300 ERROR: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\ab8fc2fd-0127-4d08-8e2c-e8e4a9100653\nexus_107.py Ошибка: Passing a dict as an indexer is not supported. Use a list instead.
+2026-04-10T14:41:21+0300 Окно выполнения: Процесс 1: ERROR:  ["Passing a dict as an indexer is not supported. Use a list instead."]
+2026-04-10T14:41:24+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T14:42:11+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T14:42:14+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\9030fd41-f8df-4d41-b6c1-6fdd4cc0a83e\nexus_107.py
+2026-04-10T14:42:29+0300 ERROR: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\9030fd41-f8df-4d41-b6c1-6fdd4cc0a83e\nexus_107.py Ошибка: name 'booking_id' is not defined
+2026-04-10T14:42:29+0300 Окно выполнения: Процесс 1: ERROR:  ["name 'booking_id' is not defined"]
+2026-04-10T14:42:33+0300 Cannot read properties of undefined (reading 'match')
+2026-04-10T14:42:33+0300 ERROR: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T14:53:12+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T14:53:15+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\d3a58007-068e-49a1-b39e-c764c8695aa6\nexus_107.py
+2026-04-10T14:53:40+0300 ERROR: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\d3a58007-068e-49a1-b39e-c764c8695aa6\nexus_107.py Ошибка: Поле 'foundIndex' содержит недопустимое значение 'Строка 0' в узле: {'ControlTypeName': 'CustomControl', 'foundIndex': 'Строка 0'}. Ожидается целое число.
+2026-04-10T14:53:40+0300 Окно выполнения: Процесс 1: ERROR:  ["Поле 'foundIndex' содержит недопустимое значение 'Строка 0' в узле: {'ControlTypeName': 'CustomControl', 'foundIndex': 'Строка 0'}. Ожидается целое число."]
+2026-04-10T14:53:53+0300 ERROR: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T14:54:08+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T14:54:11+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\c24d17df-3d9f-42c6-a300-22db310b9836\nexus_107.py
+2026-04-10T14:54:38+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\c24d17df-3d9f-42c6-a300-22db310b9836\nexus_107.py
+2026-04-10T14:54:41+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T15:35:22+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T15:35:24+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\ef3f987b-6ad1-4622-a1a8-8ebae0c9ff3c\nexus_107.py
+2026-04-10T15:36:26+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\ef3f987b-6ad1-4622-a1a8-8ebae0c9ff3c\nexus_107.py
+2026-04-10T15:36:26+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T15:37:50+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T15:37:52+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\a1cb53b2-2ada-4097-85ce-fa6c23aeb309\nexus_107.py
+2026-04-10T15:38:53+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\a1cb53b2-2ada-4097-85ce-fa6c23aeb309\nexus_107.py
+2026-04-10T15:38:53+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T15:43:51+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T15:43:53+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\a136e645-c88a-4f8f-953c-e1b66a26fa44\nexus_107.py
+2026-04-10T15:44:46+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\a136e645-c88a-4f8f-953c-e1b66a26fa44\nexus_107.py
+2026-04-10T15:44:46+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T15:46:24+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T15:46:25+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\883edde4-94f5-48d3-8871-3e6094799702\nexus_107.py
+2026-04-10T15:47:23+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T15:50:52+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T15:50:54+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\d55de1d0-db47-490f-93df-8502c0268c44\nexus_107.py
+2026-04-10T15:51:38+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\d55de1d0-db47-490f-93df-8502c0268c44\nexus_107.py
+2026-04-10T15:51:38+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T15:53:36+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T15:53:37+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\2e0d95c5-5eda-467d-95e4-22d36dd15405\nexus_107.py
+2026-04-10T15:55:00+0300 ERROR: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\2e0d95c5-5eda-467d-95e4-22d36dd15405\nexus_107.py Ошибка: Find Control Timeout(10s): {ControlType: CustomControl}
+2026-04-10T15:55:00+0300 Окно выполнения: Процесс 1: ERROR:  ["Find Control Timeout(10s): {ControlType: CustomControl}"]
+2026-04-10T15:55:02+0300 ERROR: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T15:56:01+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T15:56:03+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\27fc3c1f-cf23-48cd-82d9-8e0c2d9cea2f\nexus_107.py
+2026-04-10T15:56:24+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\27fc3c1f-cf23-48cd-82d9-8e0c2d9cea2f\nexus_107.py
+2026-04-10T15:56:24+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T16:00:48+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T16:00:49+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\406b056f-4975-4e99-92b5-1ce0493e7264\nexus_107.py
+2026-04-10T16:01:10+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\406b056f-4975-4e99-92b5-1ce0493e7264\nexus_107.py
+2026-04-10T16:01:10+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T16:01:28+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T16:01:29+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\5ba828bd-0299-4d0f-bf95-2aeacce1cf13\nexus_107.py
+2026-04-10T16:01:50+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\5ba828bd-0299-4d0f-bf95-2aeacce1cf13\nexus_107.py
+2026-04-10T16:01:50+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T16:02:12+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T16:02:13+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\827ebfe5-3eed-4e47-afdf-eef2d2a26038\nexus_107.py
+2026-04-10T16:03:29+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\827ebfe5-3eed-4e47-afdf-eef2d2a26038\nexus_107.py
+2026-04-10T16:03:29+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T16:04:50+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T16:04:52+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\ad16a789-32ef-4881-bd98-97a4dedcb1c2\nexus_107.py
+2026-04-10T16:05:32+0300 ERROR: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\ad16a789-32ef-4881-bd98-97a4dedcb1c2\nexus_107.py Ошибка: can only concatenate str (not "int") to str
+2026-04-10T16:05:32+0300 Окно выполнения: Процесс 1: ERROR:  ["can only concatenate str (not \"int\") to str"]
+2026-04-10T16:05:41+0300 ERROR: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T16:06:06+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T16:06:07+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\caf1b1c3-d184-473e-882a-61605dbd3a44\nexus_107.py
+2026-04-10T16:06:08+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T16:06:18+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T16:06:20+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\8ba7275b-6914-4fd9-9aad-292d9da382ac\nexus_107.py
+2026-04-10T16:07:04+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\8ba7275b-6914-4fd9-9aad-292d9da382ac\nexus_107.py
+2026-04-10T16:07:04+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T17:37:01+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
+2026-04-10T17:37:04+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\58484e6b-9e35-4ae8-aee3-62a34bfe83c9\nexus_107.py
+2026-04-10T17:38:11+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\resource\58484e6b-9e35-4ae8-aee3-62a34bfe83c9\nexus_107.py
+2026-04-10T17:38:11+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR8\PR8_Zharov_RPA_Desktop_p2_Problem2_var14\process\Процесс 1.json
